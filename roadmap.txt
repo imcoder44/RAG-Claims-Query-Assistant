@@ -1,0 +1,415 @@
+<mxfile host="app.diagrams.net" modified="2025-12-05T12:00:00.000Z" agent="Mozilla/5.0" etag="claims-roadmap" version="21.0.0" type="device">
+  <diagram name="Future Roadmap" id="future-roadmap">
+    <mxGraphModel dx="1434" dy="780" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Background -->
+        <mxCell id="background" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a1a2e;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1600" height="900" as="geometry" />
+        </mxCell>
+        
+        <!-- Title -->
+        <mxCell id="title" value="Future Roadmap" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=36;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="600" y="25" width="400" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="RAG-Powered Claims Query Assistant - Evolution Beyond Hackathon" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="450" y="70" width="700" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Timeline Arrow -->
+        <mxCell id="timeline-arrow" value="" style="shape=flexArrow;endArrow=classic;html=1;strokeWidth=1;fillColor=#333355;strokeColor=#4a4a6a;endWidth=20;endSize=8;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="80" y="450" as="sourcePoint" />
+            <mxPoint x="1520" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Timeline Labels -->
+        <mxCell id="timeline-label" value="TIMELINE" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="40" y="465" width="80" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- ==================== PHASE 1 ==================== -->
+        <mxCell id="phase1-container" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;strokeColor=#2196f3;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="80" y="140" width="260" height="280" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 1 Header -->
+        <mxCell id="phase1-badge" value="CURRENT" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#4caf50;strokeColor=#2e7d32;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="150" width="70" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1-icon" value="🚀" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;" vertex="1" parent="1">
+          <mxGeometry x="280" y="145" width="50" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1-title" value="Phase 1: Foundation" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#2196f3;" vertex="1" parent="1">
+          <mxGeometry x="95" y="175" width="200" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1-timeline" value="Hackathon (Week 1-2)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="95" y="198" width="150" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 1 Items -->
+        <mxCell id="phase1-items" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0d2137;strokeColor=#1565c0;" vertex="1" parent="1">
+          <mxGeometry x="95" y="225" width="230" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1-content" value="✅ Synthetic data generation&#xa;&#xa;✅ FAISS vector index&#xa;&#xa;✅ FastAPI REST backend&#xa;&#xa;✅ Streamlit UI + Charts&#xa;&#xa;✅ Basic fraud detection&#xa;&#xa;✅ Template-based answers" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#ffffff;spacingLeft=10;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="95" y="225" width="230" height="180" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 1 Connector -->
+        <mxCell id="phase1-dot" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#2196f3;strokeColor=#1565c0;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="195" y="435" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1-line" value="" style="endArrow=none;html=1;strokeWidth=3;strokeColor=#2196f3;dashed=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="210" y="420" as="sourcePoint" />
+            <mxPoint x="210" y="435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- ==================== PHASE 2 ==================== -->
+        <mxCell id="phase2-container" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;strokeColor=#9c27b0;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="370" y="140" width="260" height="280" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 2 Header -->
+        <mxCell id="phase2-badge" value="NEXT" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ff9800;strokeColor=#f57c00;fontColor=#ffffff;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="150" width="50" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2-icon" value="🧠" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;" vertex="1" parent="1">
+          <mxGeometry x="570" y="145" width="50" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2-title" value="Phase 2: Enhanced Intelligence" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#9c27b0;" vertex="1" parent="1">
+          <mxGeometry x="385" y="175" width="230" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2-timeline" value="Month 1-2" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="385" y="198" width="100" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 2 Items -->
+        <mxCell id="phase2-items" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0d2137;strokeColor=#7b1fa2;" vertex="1" parent="1">
+          <mxGeometry x="385" y="225" width="230" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2-content" value="🔄 Fine-tuned medical embeddings&#xa;&#xa;🔄 Local LLM (GPT4All, Llama 2)&#xa;&#xa;🔄 Advanced fraud patterns&#xa;&#xa;🔄 Multi-turn conversations&#xa;&#xa;🔄 Query history &amp; favorites&#xa;&#xa;🔄 Export reports (PDF/Excel)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#ffffff;spacingLeft=10;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="385" y="225" width="230" height="180" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 2 Connector -->
+        <mxCell id="phase2-dot" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#9c27b0;strokeColor=#7b1fa2;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="485" y="435" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2-line" value="" style="endArrow=none;html=1;strokeWidth=3;strokeColor=#9c27b0;dashed=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="420" as="sourcePoint" />
+            <mxPoint x="500" y="435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- ==================== PHASE 3 ==================== -->
+        <mxCell id="phase3-container" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;strokeColor=#ff5722;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="660" y="140" width="260" height="280" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 3 Header -->
+        <mxCell id="phase3-icon" value="🏢" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;" vertex="1" parent="1">
+          <mxGeometry x="860" y="145" width="50" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="phase3-title" value="Phase 3: Enterprise Ready" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#ff5722;" vertex="1" parent="1">
+          <mxGeometry x="675" y="175" width="220" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="phase3-timeline" value="Month 3-6" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="675" y="198" width="100" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 3 Items -->
+        <mxCell id="phase3-items" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0d2137;strokeColor=#e64a19;" vertex="1" parent="1">
+          <mxGeometry x="675" y="225" width="230" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="phase3-content" value="📋 Auth &amp; RBAC&#xa;&#xa;📋 HIPAA audit logging&#xa;&#xa;📋 Real-time ingestion pipeline&#xa;&#xa;📋 PostgreSQL/MongoDB&#xa;&#xa;📋 Docker + Kubernetes&#xa;&#xa;📋 Redis caching" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#ffffff;spacingLeft=10;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="675" y="225" width="230" height="180" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 3 Connector -->
+        <mxCell id="phase3-dot" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ff5722;strokeColor=#e64a19;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="775" y="435" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phase3-line" value="" style="endArrow=none;html=1;strokeWidth=3;strokeColor=#ff5722;dashed=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="790" y="420" as="sourcePoint" />
+            <mxPoint x="790" y="435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- ==================== PHASE 4 ==================== -->
+        <mxCell id="phase4-container" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;strokeColor=#00bcd4;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="950" y="140" width="260" height="280" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 4 Header -->
+        <mxCell id="phase4-icon" value="📈" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="145" width="50" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="phase4-title" value="Phase 4: Scale &amp; Intelligence" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#00bcd4;" vertex="1" parent="1">
+          <mxGeometry x="965" y="175" width="230" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="phase4-timeline" value="Month 6-12" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="965" y="198" width="100" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 4 Items -->
+        <mxCell id="phase4-items" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0d2137;strokeColor=#0097a7;" vertex="1" parent="1">
+          <mxGeometry x="965" y="225" width="230" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="phase4-content" value="🚀 Multi-tenant SaaS&#xa;&#xa;🚀 GPU-accelerated FAISS&#xa;&#xa;🚀 Denial prediction ML&#xa;&#xa;🚀 Anomaly detection&#xa;&#xa;🚀 EHR/EMR integration&#xa;&#xa;🚀 Mobile app for adjusters" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#ffffff;spacingLeft=10;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="965" y="225" width="230" height="180" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 4 Connector -->
+        <mxCell id="phase4-dot" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#00bcd4;strokeColor=#0097a7;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="1065" y="435" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phase4-line" value="" style="endArrow=none;html=1;strokeWidth=3;strokeColor=#00bcd4;dashed=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1080" y="420" as="sourcePoint" />
+            <mxPoint x="1080" y="435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- ==================== PHASE 5 ==================== -->
+        <mxCell id="phase5-container" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e3a5f;strokeColor=#ffc107;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="140" width="260" height="280" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 5 Header -->
+        <mxCell id="phase5-badge" value="VISION" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffc107;strokeColor=#ffa000;fontColor=#000000;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="150" width="55" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="phase5-icon" value="🎯" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=32;" vertex="1" parent="1">
+          <mxGeometry x="1440" y="145" width="50" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="phase5-title" value="Phase 5: AI-First Platform" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#ffc107;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="175" width="220" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="phase5-timeline" value="Year 2+" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#888888;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="198" width="100" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 5 Items -->
+        <mxCell id="phase5-items" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0d2137;strokeColor=#ffa000;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="225" width="230" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="phase5-content" value="🎯 Auto-adjudication AI&#xa;&#xa;🎯 Claims outcome prediction&#xa;&#xa;🎯 Provider risk scoring&#xa;&#xa;🎯 Compliance automation&#xa;&#xa;🎯 Multi-language support&#xa;&#xa;🎯 Voice-enabled queries" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontColor=#ffffff;spacingLeft=10;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="225" width="230" height="180" as="geometry" />
+        </mxCell>
+        
+        <!-- Phase 5 Connector -->
+        <mxCell id="phase5-dot" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffc107;strokeColor=#ffa000;strokeWidth=3;" vertex="1" parent="1">
+          <mxGeometry x="1355" y="435" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="phase5-line" value="" style="endArrow=none;html=1;strokeWidth=3;strokeColor=#ffc107;dashed=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1370" y="420" as="sourcePoint" />
+            <mxPoint x="1370" y="435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- ==================== BOTTOM SECTION ==================== -->
+        
+        <!-- Timeline Markers -->
+        <mxCell id="marker1" value="Week 1-2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#2196f3;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="170" y="470" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="marker2" value="Month 1-2" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#9c27b0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="470" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="marker3" value="Month 3-6" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#ff5722;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="750" y="470" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="marker4" value="Month 6-12" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#00bcd4;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="470" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="marker5" value="Year 2+" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#ffc107;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="470" width="80" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- Key Metrics Section -->
+        <mxCell id="metrics-container" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#252547;strokeColor=#4a4a6a;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="520" width="1420" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="metrics-title" value="Key Evolution Metrics" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="100" y="530" width="200" height="25" as="geometry" />
+        </mxCell>
+        
+        <!-- Metric 1 -->
+        <mxCell id="metric1-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1565c0;strokeColor=#0d47a1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="565" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="metric1-value" value="1K → 10M+" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="100" y="570" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="metric1-label" value="Claims Indexed" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#bbdefb;" vertex="1" parent="1">
+          <mxGeometry x="100" y="600" width="180" height="25" as="geometry" />
+        </mxCell>
+        
+        <!-- Metric 2 -->
+        <mxCell id="metric2-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7b1fa2;strokeColor=#4a148c;" vertex="1" parent="1">
+          <mxGeometry x="300" y="565" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="metric2-value" value="&lt;100ms → &lt;50ms" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="300" y="570" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="metric2-label" value="Query Latency" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#e1bee7;" vertex="1" parent="1">
+          <mxGeometry x="300" y="600" width="180" height="25" as="geometry" />
+        </mxCell>
+        
+        <!-- Metric 3 -->
+        <mxCell id="metric3-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e64a19;strokeColor=#bf360c;" vertex="1" parent="1">
+          <mxGeometry x="500" y="565" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="metric3-value" value="3 → 15+" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="500" y="570" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="metric3-label" value="Fraud Detection Rules" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#ffccbc;" vertex="1" parent="1">
+          <mxGeometry x="500" y="600" width="180" height="25" as="geometry" />
+        </mxCell>
+        
+        <!-- Metric 4 -->
+        <mxCell id="metric4-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00838f;strokeColor=#006064;" vertex="1" parent="1">
+          <mxGeometry x="700" y="565" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="metric4-value" value="1 → 100+" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="700" y="570" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="metric4-label" value="Concurrent Users" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#b2ebf2;" vertex="1" parent="1">
+          <mxGeometry x="700" y="600" width="180" height="25" as="geometry" />
+        </mxCell>
+        
+        <!-- Metric 5 -->
+        <mxCell id="metric5-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9a825;strokeColor=#f57f17;" vertex="1" parent="1">
+          <mxGeometry x="900" y="565" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="metric5-value" value="0 → 95%+" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="900" y="570" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="metric5-label" value="Prediction Accuracy" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="900" y="600" width="180" height="25" as="geometry" />
+        </mxCell>
+        
+        <!-- Metric 6 -->
+        <mxCell id="metric6-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2e7d32;strokeColor=#1b5e20;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="565" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="metric6-value" value="Local → Cloud" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="570" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="metric6-label" value="Deployment Model" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#c8e6c9;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="600" width="180" height="25" as="geometry" />
+        </mxCell>
+        
+        <!-- Metric 7 -->
+        <mxCell id="metric7-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c2185b;strokeColor=#880e4f;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="565" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="metric7-value" value="CPU → GPU" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="570" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="metric7-label" value="Inference Hardware" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#f8bbd9;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="600" width="180" height="25" as="geometry" />
+        </mxCell>
+        
+        <!-- ==================== TECHNOLOGY EVOLUTION ==================== -->
+        <mxCell id="tech-evolution-container" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#252547;strokeColor=#4a4a6a;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="670" width="1420" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="tech-evolution-title" value="Technology Evolution Path" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="100" y="680" width="220" height="25" as="geometry" />
+        </mxCell>
+        
+        <!-- Tech Evolution Items -->
+        <mxCell id="tech1" value="FAISS (CPU)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1565c0;strokeColor=#0d47a1;fontColor=#ffffff;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="715" width="100" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="tech-arrow1" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="210" y="732" as="sourcePoint" />
+            <mxPoint x="240" y="732" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tech2" value="+ LLM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#7b1fa2;strokeColor=#4a148c;fontColor=#ffffff;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="715" width="80" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="tech-arrow2" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="340" y="732" as="sourcePoint" />
+            <mxPoint x="370" y="732" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tech3" value="+ Docker/K8s" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e64a19;strokeColor=#bf360c;fontColor=#ffffff;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="715" width="110" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="tech-arrow3" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="732" as="sourcePoint" />
+            <mxPoint x="530" y="732" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tech4" value="+ PostgreSQL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00838f;strokeColor=#006064;fontColor=#ffffff;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="715" width="110" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="tech-arrow4" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="660" y="732" as="sourcePoint" />
+            <mxPoint x="690" y="732" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tech5" value="+ Redis Cache" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d32f2f;strokeColor=#b71c1c;fontColor=#ffffff;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="700" y="715" width="110" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="tech-arrow5" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="820" y="732" as="sourcePoint" />
+            <mxPoint x="850" y="732" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tech6" value="+ GPU Inference" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388e3c;strokeColor=#1b5e20;fontColor=#ffffff;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="860" y="715" width="120" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="tech-arrow6" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="990" y="732" as="sourcePoint" />
+            <mxPoint x="1020" y="732" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tech7" value="+ ML Pipeline" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f57c00;strokeColor=#e65100;fontColor=#ffffff;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="715" width="110" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="tech-arrow7" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1150" y="732" as="sourcePoint" />
+            <mxPoint x="1180" y="732" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tech8" value="+ EHR Integration" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#5e35b1;strokeColor=#311b92;fontColor=#ffffff;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="715" width="130" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="tech-arrow8" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1330" y="732" as="sourcePoint" />
+            <mxPoint x="1360" y="732" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tech9" value="Full Platform" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffc107;strokeColor=#ff8f00;fontColor=#000000;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="715" width="110" height="35" as="geometry" />
+        </mxCell>
+        
+        <!-- Footer -->
+        <mxCell id="footer" value="RAG Claims Query Assistant | Hackathon 2025 | Built with FAISS + FastAPI + Streamlit" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="500" y="790" width="600" height="25" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,5 @@
+# Data directory
+# Generated files will be stored here:
+# - claims_1k.csv: Synthetic claims data (1000 rows)
+# - claims_5k.csv: Synthetic claims data (5000 rows)  
+# - claims_text.jsonl: Processed text records for embedding
